@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #15202b;
+    color: #ffffff;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding: 20px;
+    background: linear-gradient(135deg, #1da1f2 0%, #0d8bd9 100%);
+    border-radius: 15px;
+}
+
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #e8f5fe;
+    font-size: 0.95em;
+}
+
+.tweet-form-container {
+    background: #192734;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    border: 1px solid #38444d;
+}
+
+.tweet-form-container h2 {
+    color: #1da1f2;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    position: relative;
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 12px;
+    background: #253341;
+    border: 1px solid #38444d;
+    border-radius: 8px;
+    color: #ffffff;
+    font-size: 1em;
+    font-family: inherit;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    outline: none;
+    border-color: #1da1f2;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.char-count {
+    text-align: right;
+    font-size: 0.85em;
+    color: #8899a6;
+    margin-top: 5px;
+}
+
+button {
+    background: #1da1f2;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s;
+    margin-right: 10px;
+}
+
+button:hover {
+    background: #0d8bd9;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+#cancelBtn {
+    background: #657786;
+}
+
+#cancelBtn:hover {
+    background: #556676;
+}
+
+.tweets-container {
+    background: #192734;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #38444d;
+}
+
+.tweets-container h2 {
+    color: #1da1f2;
+    margin-bottom: 20px;
+    font-size: 1.3em;
+}
+
+#tweetsListContainer {
+    max-height: 600px;
+    overflow-y: auto;
+}
+
+#tweetsListContainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+#tweetsListContainer::-webkit-scrollbar-track {
+    background: #253341;
+    border-radius: 10px;
+}
+
+#tweetsListContainer::-webkit-scrollbar-thumb {
+    background: #38444d;
+    border-radius: 10px;
+}
+
+#tweetsListContainer::-webkit-scrollbar-thumb:hover {
+    background: #4a5a6a;
+}
+
+.tweet {
+    background: #253341;
+    padding: 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #38444d;
+    transition: border-color 0.3s, transform 0.2s;
+}
+
+.tweet:hover {
+    border-color: #1da1f2;
+    transform: translateY(-2px);
+}
+
+.tweet-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.tweet-author {
+    font-weight: bold;
+    color: #1da1f2;
+    font-size: 1.1em;
+}
+
+.tweet-date {
+    color: #8899a6;
+    font-size: 0.85em;
+}
+
+.tweet-content {
+    color: #ffffff;
+    margin-bottom: 15px;
+    word-wrap: break-word;
+}
+
+.tweet-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.tweet-actions button {
+    padding: 8px 15px;
+    font-size: 0.85em;
+}
+
+.edit-btn {
+    background: #17bf63;
+}
+
+.edit-btn:hover {
+    background: #12a054;
+}
+
+.delete-btn {
+    background: #e0245e;
+}
+
+.delete-btn:hover {
+    background: #c01d4e;
+}
+
+.no-tweets {
+    text-align: center;
+    padding: 40px;
+    color: #8899a6;
+    font-size: 1.1em;
+}
+
+.loading {
+    text-align: center;
+    padding: 20px;
+    color: #1da1f2;
+}
+
+@media (max-width: 640px) {
+    .container {
+        padding: 0;
+    }
+
+    header h1 {
+        font-size: 2em;
+    }
+
+    .tweet-form-container,
+    .tweets-container {
+        padding: 15px;
+        border-radius: 10px;
+    }
+
+    .tweet {
+        padding: 15px;
+    }
+
+    .tweet-actions {
+        flex-direction: column;
+    }
+
+    .tweet-actions button {
+        width: 100%;
+    }
+}

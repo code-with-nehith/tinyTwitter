@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TinyTwitter</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐦 TinyTwitter</h1>
+            <p class="subtitle">A minimal Twitter clone demonstrating basic CRUD operations</p>
+        </header>
+
+        <div class="tweet-form-container">
+            <h2>Post a Tweet</h2>
+            <form id="tweetForm">
+                <input type="hidden" id="tweetId" value="">
+                <div class="form-group">
+                    <input type="text" id="author" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <textarea id="content" placeholder="What's happening?" required maxlength="280"></textarea>
+                    <div class="char-count"><span id="charCount">0</span>/280</div>
+                </div>
+                <button type="submit" id="submitBtn">Tweet</button>
+                <button type="button" id="cancelBtn" style="display: none;">Cancel</button>
+            </form>
+        </div>
+
+        <div class="tweets-container">
+            <h2>Tweets</h2>
+            <div id="tweetsListContainer">
+                <div id="tweetsList"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/app.js"></script>
+</body>
+</html>
